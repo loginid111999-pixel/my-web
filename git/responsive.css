@@ -1,0 +1,275 @@
+@media screen and (max-width: 430px) {
+   
+    
+    /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Background */
+.main {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.5) 50%), url(bgimage.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    max-width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.icon {
+    height: 70px;
+}
+
+.logo {
+    color: #ff7200;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+}
+
+.logo p {
+    font-size: 10px;
+    color: #beb4be;
+    margin-top: 5px;
+}
+
+/* Menu */
+.menu ul {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #ff7200;
+}
+
+/* Search */
+.search {
+    display: flex;
+    gap: 5px;
+}
+
+.srch {
+    padding: 8px;
+    border: 1px solid #ff7200;
+    border-right: none;
+    border-radius: 5px 0 0 5px;
+    background: transparent;
+    color: #fff;
+}
+
+.btn {
+    padding: 8px 15px;
+    background: #ff7200;
+    color: #fff;
+    border: 1px solid #ff7200;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+
+/* Content */
+.content {
+    max-width: 1200px;
+    margin: 50px auto;
+    color: #fff;
+    padding: 0 20px;
+    position: relative;
+}
+
+.content h1 {
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.content span {
+    color: #ff7200;
+    font-size: 50px;
+}
+
+.content .par {
+    margin-top: 20px;
+    line-height: 1.5;
+}
+
+/* Join button */
+.join {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #ff7200;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.join a {
+    text-decoration: none;
+    color: #000;
+}
+
+/* Form */
+.form {
+    width: 90%;
+    max-width: 300px;
+    background: rgba(0,0,0,0.8);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.form h2 {
+    text-align: center;
+    color: #ff7200;
+    margin-bottom: 15px;
+}
+
+.form input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 1px solid #ff7200;
+    background: transparent;
+    color: #fff;
+}
+
+.form input:focus {
+    outline: none;
+}
+
+.btnn {
+    width: 100%;
+    padding: 10px;
+    background: #ff7200;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btnn:hover {
+    background: #fff;
+    color: #ff7200;
+}
+
+/* Icons */
+.icons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.icons ion-icon {
+    font-size: 25px;
+    margin: 0 5px;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.icons ion-icon:hover {
+    color: #ff7200;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #ff7200;
+}
+
+/* Responsive */
+@media screen and (max-width: 1024px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+    }
+
+    .menu ul {
+        justify-content: center;
+    }
+
+    .search {
+        justify-content: center;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    .content span {
+        font-size: 40px;
+    }
+
+    .form {
+        position: static;
+        transform: none;
+        margin: 30px auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .menu ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .content h1 {
+        font-size: 24px;
+    }
+
+    .content span {
+        font-size: 35px;
+    }
+
+    .search {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .btn, .srch {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .logo {
+        font-size: 22px;
+    }
+
+    .content h1 {
+        font-size: 20px;
+    }
+
+    .content span {
+        font-size: 28px;
+    }
+
+    .form {
+        width: 95%;
+    }
+
+    .icons ion-icon {
+        font-size: 20px;
+    }
+}
